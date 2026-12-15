@@ -19,3 +19,38 @@
 - Este documento descreve o processo em linhas gerais. Os prompts e as conversas originais não foram arquivados, e por isso não estão aqui.
 - A monografia não é uma avaliação de desempenho dos modelos; o foco do repositório é mostrar a prática de usar IA com revisão humana.
 - Uso de IA em trabalhos acadêmicos deve seguir as regras da instituição. O orientador autorizou a publicação deste material.
+
+## Exemplos ilustrativos de prompts
+
+> **Atenção:** os três exemplos abaixo **não são o registro real das conversas do autor**, que não foram guardadas. São modelos ilustrativos do tipo de prompt e da etapa de validação que o fluxo descrito acima prevê.
+
+**1. Rascunho a partir de fontes já selecionadas pelo autor**
+
+```text
+Estou escrevendo a seção "Medidas compensatórias" de uma monografia de Ciências Biológicas.
+Use APENAS os trechos abaixo, que selecionei dos artigos X e Y. Resuma em 2 parágrafos
+os problemas apontados. Não cite nenhum autor que não esteja nos trechos.
+[trechos colados pelo autor]
+```
+
+*Validação humana:* o autor confere cada afirmação do rascunho contra o trecho original.
+
+**2. Crítica do texto**
+
+```text
+Leia o parágrafo abaixo e liste afirmações sem fonte, generalizações e trechos ambíguos.
+Não reescreva; só aponte.
+[parágrafo do autor]
+```
+
+*Validação humana:* o autor decide o que corrigir e reescreve com as próprias palavras.
+
+**3. Checagem de consistência**
+
+```text
+Compare a conclusão abaixo com os resultados descritos. Há alguma conclusão que
+os resultados não sustentam? Responda em tópicos.
+[resultados e conclusão do autor]
+```
+
+*Validação humana:* o autor volta às fontes e ajusta o texto onde a crítica procede.
